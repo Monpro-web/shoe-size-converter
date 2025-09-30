@@ -3,7 +3,7 @@ import { Users, Baby, Heart, Table, ChevronDown, ChevronUp } from 'lucide-react'
 // import Header from './components/Header';
 import Footer from './components/Footer';
 // import { Banner } from './components/Banner';
-import bannerImage from './bannerImage.png'; // Зургийг импортлов
+// import bannerImage from './bannerImage.png'; // Зургийг импортлов
 
 interface SizeData {
   us: number;
@@ -117,7 +117,7 @@ function App() {
               </div>
               <span className="font-semibold text-lg">Burzai-Zar.com</span>
             </div>
-            <img src={bannerImage} alt="Тайлбар" width={300} height={300} />
+            {/* <img src={bannerImage} alt="Тайлбар" width={300} height={300} /> */}
             <span className="hidden sm:inline text-sm opacity-90">
               • Эмэгтэйчүүдийн хамгийн сайхан гутал, хувцас •
             </span>
